@@ -1,0 +1,1 @@
+df = df.dropna(subset=["Type2"]) #drop not available
